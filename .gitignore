@@ -22,3 +22,5 @@ erl_crash.dump
 /.nerves
 .DS_*
 ._*
+/fwup.conf
+/checksum.exs
